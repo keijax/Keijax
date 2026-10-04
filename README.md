@@ -1,13 +1,8 @@
-# Hi👋🏻, I'm Kiavash! </br>
-I focus on leveraging AI and tackling algorithmic problems to develop innovative solutions and contribute to cutting-edge research.</br>
-🤝 Open to collaboration on impactful AI research, development, and algorithmic problem-solving.</br>
+I focus on edge research.</br>
 
 <p align="center"> 
   <img src="https://raw.githubusercontent.com/gist/vininjr/d29bb07bdadb41e4b0923bc8fa748b1a/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif" alt="coding" width="400px">
 </p>
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kiarash-hamini-966496287)
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
